@@ -1,0 +1,21 @@
+# API
+fastapi>=0.111
+uvicorn[standard]>=0.29
+
+# AI
+openai>=1.0
+langfuse>=3.0
+chromadb>=0.5
+
+# Scheduling
+apscheduler>=3.10
+
+# Utils
+numpy>=1.26
+requests>=2.31
+python-dotenv>=1.0
+
+
+# Tracing
+
+langfuse

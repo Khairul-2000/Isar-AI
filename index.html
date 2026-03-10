@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Status</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;              
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f4f4f4;
+        }
+        .container {
+            text-align: center;
+            padding: 24px;
+            max-width: 720px;
+        }
+        .status-btn {
+            display: inline-block;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 999px;
+            background: #1f7a1f;
+            color: #fff;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            box-shadow: 0 10px 25px rgba(31, 122, 31, 0.35);
+        }
+        .info-title {
+            margin: 18px 0 8px;
+            color: #222;
+        }
+        .info-text {
+            color: #555;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button class="status-btn">SERVER IS ON</button>
+        <h1 class="info-title">Discount Meal Planner API</h1>
+        <p class="info-text">
+            This API helps you plan meals based on available discounts.
+            Documentation and usage details are available at <a href="/docs">/docs</a>.
+        </p>
+    </div>
+</body>
+</html>
